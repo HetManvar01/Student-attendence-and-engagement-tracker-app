@@ -1,5 +1,4 @@
 # 🎓 AttendIQ — Student Attendance & Engagement Tracker
-**CEC-3 Project | Python Streamlit Web Application**
 
 ---
 

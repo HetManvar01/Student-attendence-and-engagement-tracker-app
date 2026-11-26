@@ -4,7 +4,7 @@
 
 ## 📁 File Structure
 ```
-CEC-3_App/
+Student Attendence & Engagement Tracker_App/
 ├── app.py            ← Main application (entry point)
 ├── auth.py           ← Authentication logic (login, signup, hashing)
 ├── database.py       ← SQLite CRUD operations
